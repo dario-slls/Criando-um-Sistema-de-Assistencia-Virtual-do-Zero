@@ -1,0 +1,8 @@
+criando um sistema de assistência virtual do zero/
+│
+├── main.py                
+├── stt.py                 # Speech to Text
+├── tts.py                 # Text to Speech
+├── commands.py            
+├── README.md 
+└── requirements.txt
